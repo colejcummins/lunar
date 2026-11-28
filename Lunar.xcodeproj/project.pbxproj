@@ -1,0 +1,1023 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+		10F56AE9C3065EE2866A75C2 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1500;
+				LastUpgradeCheck = 1500;
+				TargetAttributes = {
+					647EF22DD79C51208F691DF8 = {
+						CreatedOnToolsVersion = 15.0;
+					};
+					DADBBA1E046057A29916A0AD = {
+						CreatedOnToolsVersion = 15.0;
+					};
+					4447C685A6A35A5BA97D2366 = {
+						CreatedOnToolsVersion = 15.0;
+					};
+					33BF563CC09254609C0A6B90 = {
+						CreatedOnToolsVersion = 15.0;
+					};
+					605E6D4ED8305220A49C2A65 = {
+						CreatedOnToolsVersion = 15.0;
+					};
+					74E12BC0352157BCA350E101 = {
+						CreatedOnToolsVersion = 15.0;
+					};
+				};
+			};
+			buildConfigurationList = 4CD67A5B56F25B2B9563254C /* Build configuration list for PBXProject "Lunar" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 052DED885A0151CF9BF21CE2;
+			productRefGroup = EC9F8FEC857D508B9DB25615 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				647EF22DD79C51208F691DF8 /* LunarShared */,
+				DADBBA1E046057A29916A0AD /* Lunar */,
+				4447C685A6A35A5BA97D2366 /* LunarMonitor */,
+				33BF563CC09254609C0A6B90 /* LunarReport */,
+				605E6D4ED8305220A49C2A65 /* LunarShieldConfiguration */,
+				74E12BC0352157BCA350E101 /* LunarShieldAction */,
+			);
+		};
+		E53ED75DE91E5292B577583D /* AppModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppModel.swift; sourceTree = "<group>"; };
+		80B39B3909F35101923CFE9B /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		F63185B25DD15502AFAAB39B /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		709787152D055F3D8D2D1113 /* Lunar.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = Lunar.entitlements; sourceTree = "<group>"; };
+		20B51D13BCD7578CA7786ACF /* LunarApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LunarApp.swift; sourceTree = "<group>"; };
+		9FB5DBA3BF075D7CBF21C806 /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; lastKnownFileType = text.xml; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		7009F3B346825B22A82BFF26 /* LunarTheme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LunarTheme.swift; sourceTree = "<group>"; };
+		7C4F9C08072B57A4A3956627 /* AuthorizationView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AuthorizationView.swift; sourceTree = "<group>"; };
+		C34AC6BDF4B25586955E1638 /* HomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeView.swift; sourceTree = "<group>"; };
+		F3E397FD6B145C2B8D53D257 /* LimitEditorView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LimitEditorView.swift; sourceTree = "<group>"; };
+		60633C9B71AE5E64BE7CC1A0 /* RootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootView.swift; sourceTree = "<group>"; };
+		8BE5E5C610D05C32A47921B7 /* UsageReportView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UsageReportView.swift; sourceTree = "<group>"; };
+		BD5B506905DF5B14A5C9C5A0 /* DeviceActivityMonitorExtension.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DeviceActivityMonitorExtension.swift; sourceTree = "<group>"; };
+		A0F68489F4C05266A281F44C /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		15618063EC2B5DCA96DB6E96 /* LunarMonitor.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = LunarMonitor.entitlements; sourceTree = "<group>"; };
+		AB12665343255C6F859945D0 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		0898902896765B7183A48E2E /* LunarReport.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = LunarReport.entitlements; sourceTree = "<group>"; };
+		AAE42AED0EA35663B6644899 /* LunarReportExtension.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LunarReportExtension.swift; sourceTree = "<group>"; };
+		794675EEA57F52D4AA624841 /* UsageReportScene.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UsageReportScene.swift; sourceTree = "<group>"; };
+		55B5B9EFE86657009143FA06 /* UsageReportView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UsageReportView.swift; sourceTree = "<group>"; };
+		25E45D5ED6595E879477BAEA /* LunarShared.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = LunarShared.entitlements; sourceTree = "<group>"; };
+		6AF1EE208719599087743CF0 /* LimitStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LimitStore.swift; sourceTree = "<group>"; };
+		E95F85D9163353BCA3433939 /* LunarConstants.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LunarConstants.swift; sourceTree = "<group>"; };
+		3711F0C18E8D5584830FAF46 /* MonitoringService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MonitoringService.swift; sourceTree = "<group>"; };
+		6E03C84B53B4546A9305AB8C /* ShieldEnforcer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShieldEnforcer.swift; sourceTree = "<group>"; };
+		B31C4D02EACE5B1184B3AE14 /* UsageLimit.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UsageLimit.swift; sourceTree = "<group>"; };
+		B755C38A05335DB1A5613680 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		7E1F226822A656B49DA52034 /* LunarShieldAction.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = LunarShieldAction.entitlements; sourceTree = "<group>"; };
+		01CB564950E454AEA1F561BB /* ShieldActionExtension.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShieldActionExtension.swift; sourceTree = "<group>"; };
+		202ED6288F1D5B7B97AE9BC7 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		401540B394A65D129565863F /* LunarShieldConfiguration.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = LunarShieldConfiguration.entitlements; sourceTree = "<group>"; };
+		5705D60EFE30507E91E0CE53 /* ShieldConfigurationExtension.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShieldConfigurationExtension.swift; sourceTree = "<group>"; };
+		7B9843FAF3C75AB0A58ECE32 /* DeviceActivity.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = DeviceActivity.framework; path = System/Library/Frameworks/DeviceActivity.framework; sourceTree = SDKROOT; };
+		72EB731B1EF25300A7B76D84 /* FamilyControls.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = FamilyControls.framework; path = System/Library/Frameworks/FamilyControls.framework; sourceTree = SDKROOT; };
+		FDA54C846AD85823A34EF601 /* Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Foundation.framework; path = System/Library/Frameworks/Foundation.framework; sourceTree = SDKROOT; };
+		A3AB2A82A2EF50988F68478D /* ManagedSettings.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = ManagedSettings.framework; path = System/Library/Frameworks/ManagedSettings.framework; sourceTree = SDKROOT; };
+		9CA804B375FD5B349D56E8FC /* ManagedSettingsUI.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = ManagedSettingsUI.framework; path = System/Library/Frameworks/ManagedSettingsUI.framework; sourceTree = SDKROOT; };
+		B83FBEFE2D265CF2917E6CB9 /* SwiftUI.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = SwiftUI.framework; path = System/Library/Frameworks/SwiftUI.framework; sourceTree = SDKROOT; };
+		C49966EAD96A565486ABC2F8 /* UIKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = UIKit.framework; path = System/Library/Frameworks/UIKit.framework; sourceTree = SDKROOT; };
+		78EE43D5CA13539F8B868B8C /* LunarShared.framework */ = {isa = PBXFileReference; explicitFileType = framework; includeInIndex = 0; path = LunarShared.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		4D49F5EF6C2552C1B0226965 /* Lunar.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Lunar.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		DB755CAF8C8A5075970137D3 /* LunarMonitor.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = LunarMonitor.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		FF6BF24E6104537ABECC7394 /* LunarReport.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = LunarReport.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		6D4B9EFA799F5CB6A8540A64 /* LunarShieldConfiguration.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = LunarShieldConfiguration.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		CBBA23A8C02757AB85D4A026 /* LunarShieldAction.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = LunarShieldAction.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		9FBBF8EC80EB5E99ACB9D46B /* Sources */ = {
+			isa = PBXGroup;
+			children = (
+				E95F85D9163353BCA3433939 /* LunarConstants.swift */,
+				B31C4D02EACE5B1184B3AE14 /* UsageLimit.swift */,
+				6AF1EE208719599087743CF0 /* LimitStore.swift */,
+				6E03C84B53B4546A9305AB8C /* ShieldEnforcer.swift */,
+				3711F0C18E8D5584830FAF46 /* MonitoringService.swift */,
+			);
+			path = Sources;
+			sourceTree = "<group>";
+		};
+		B9BA4FD2E7DB52359A7E5784 /* LunarShared */ = {
+			isa = PBXGroup;
+			children = (
+				9FBBF8EC80EB5E99ACB9D46B /* Sources */,
+				25E45D5ED6595E879477BAEA /* LunarShared.entitlements */,
+			);
+			path = LunarShared;
+			sourceTree = "<group>";
+		};
+		D62EDDFE3F4955A4AD787FD0 /* Theme */ = {
+			isa = PBXGroup;
+			children = (
+				7009F3B346825B22A82BFF26 /* LunarTheme.swift */,
+			);
+			path = Theme;
+			sourceTree = "<group>";
+		};
+		4EC8C6B634415529A03DB368 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				60633C9B71AE5E64BE7CC1A0 /* RootView.swift */,
+				7C4F9C08072B57A4A3956627 /* AuthorizationView.swift */,
+				C34AC6BDF4B25586955E1638 /* HomeView.swift */,
+				F3E397FD6B145C2B8D53D257 /* LimitEditorView.swift */,
+				8BE5E5C610D05C32A47921B7 /* UsageReportView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		B432BC341A6F50C98D675E3C /* Lunar */ = {
+			isa = PBXGroup;
+			children = (
+				20B51D13BCD7578CA7786ACF /* LunarApp.swift */,
+				E53ED75DE91E5292B577583D /* AppModel.swift */,
+				D62EDDFE3F4955A4AD787FD0 /* Theme */,
+				4EC8C6B634415529A03DB368 /* Views */,
+				80B39B3909F35101923CFE9B /* Assets.xcassets */,
+				9FB5DBA3BF075D7CBF21C806 /* PrivacyInfo.xcprivacy */,
+				F63185B25DD15502AFAAB39B /* Info.plist */,
+				709787152D055F3D8D2D1113 /* Lunar.entitlements */,
+			);
+			path = Lunar;
+			sourceTree = "<group>";
+		};
+		1A59A50BD8E75DA69ABA1417 /* LunarMonitor */ = {
+			isa = PBXGroup;
+			children = (
+				BD5B506905DF5B14A5C9C5A0 /* DeviceActivityMonitorExtension.swift */,
+				A0F68489F4C05266A281F44C /* Info.plist */,
+				15618063EC2B5DCA96DB6E96 /* LunarMonitor.entitlements */,
+			);
+			path = LunarMonitor;
+			sourceTree = "<group>";
+		};
+		29700E613C40531B8DFBFFCD /* LunarReport */ = {
+			isa = PBXGroup;
+			children = (
+				AAE42AED0EA35663B6644899 /* LunarReportExtension.swift */,
+				794675EEA57F52D4AA624841 /* UsageReportScene.swift */,
+				55B5B9EFE86657009143FA06 /* UsageReportView.swift */,
+				AB12665343255C6F859945D0 /* Info.plist */,
+				0898902896765B7183A48E2E /* LunarReport.entitlements */,
+			);
+			path = LunarReport;
+			sourceTree = "<group>";
+		};
+		93B961AC317D52919E4692C1 /* LunarShieldConfiguration */ = {
+			isa = PBXGroup;
+			children = (
+				5705D60EFE30507E91E0CE53 /* ShieldConfigurationExtension.swift */,
+				202ED6288F1D5B7B97AE9BC7 /* Info.plist */,
+				401540B394A65D129565863F /* LunarShieldConfiguration.entitlements */,
+			);
+			path = LunarShieldConfiguration;
+			sourceTree = "<group>";
+		};
+		634F320374975A1D8B11D490 /* LunarShieldAction */ = {
+			isa = PBXGroup;
+			children = (
+				01CB564950E454AEA1F561BB /* ShieldActionExtension.swift */,
+				B755C38A05335DB1A5613680 /* Info.plist */,
+				7E1F226822A656B49DA52034 /* LunarShieldAction.entitlements */,
+			);
+			path = LunarShieldAction;
+			sourceTree = "<group>";
+		};
+		EC9F8FEC857D508B9DB25615 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				78EE43D5CA13539F8B868B8C /* LunarShared.framework */,
+				4D49F5EF6C2552C1B0226965 /* Lunar.app */,
+				DB755CAF8C8A5075970137D3 /* LunarMonitor.appex */,
+				FF6BF24E6104537ABECC7394 /* LunarReport.appex */,
+				6D4B9EFA799F5CB6A8540A64 /* LunarShieldConfiguration.appex */,
+				CBBA23A8C02757AB85D4A026 /* LunarShieldAction.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		18EA62779C0B59F4A629435A /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				7B9843FAF3C75AB0A58ECE32 /* DeviceActivity.framework */,
+				72EB731B1EF25300A7B76D84 /* FamilyControls.framework */,
+				FDA54C846AD85823A34EF601 /* Foundation.framework */,
+				A3AB2A82A2EF50988F68478D /* ManagedSettings.framework */,
+				9CA804B375FD5B349D56E8FC /* ManagedSettingsUI.framework */,
+				B83FBEFE2D265CF2917E6CB9 /* SwiftUI.framework */,
+				C49966EAD96A565486ABC2F8 /* UIKit.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		0BFF8A415BB25902B46089C5 /* project.yml */ = {isa = PBXFileReference; lastKnownFileType = text.yaml; path = project.yml; sourceTree = "<group>"; };
+		BCE7EF5C173259838F87FB1D /* README.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = README.md; sourceTree = "<group>"; };
+		052DED885A0151CF9BF21CE2 = {
+			isa = PBXGroup;
+			children = (
+				B9BA4FD2E7DB52359A7E5784 /* LunarShared */,
+				B432BC341A6F50C98D675E3C /* Lunar */,
+				1A59A50BD8E75DA69ABA1417 /* LunarMonitor */,
+				29700E613C40531B8DFBFFCD /* LunarReport */,
+				93B961AC317D52919E4692C1 /* LunarShieldConfiguration */,
+				634F320374975A1D8B11D490 /* LunarShieldAction */,
+				18EA62779C0B59F4A629435A /* Frameworks */,
+				EC9F8FEC857D508B9DB25615 /* Products */,
+				0BFF8A415BB25902B46089C5 /* project.yml */,
+				BCE7EF5C173259838F87FB1D /* README.md */,
+			);
+			sourceTree = "<group>";
+		};
+		01E3888A8EA459A0AEE547B9 /* LunarConstants.swift in Sources */ = {isa = PBXBuildFile; fileRef = E95F85D9163353BCA3433939 /* LunarConstants.swift */; };
+		72C30D59162153CDAF6F68DB /* UsageLimit.swift in Sources */ = {isa = PBXBuildFile; fileRef = B31C4D02EACE5B1184B3AE14 /* UsageLimit.swift */; };
+		9D3DAE5FBB5859CCA3465BC3 /* LimitStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6AF1EE208719599087743CF0 /* LimitStore.swift */; };
+		7A5780B1A59F5CDF9F74B2E9 /* ShieldEnforcer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6E03C84B53B4546A9305AB8C /* ShieldEnforcer.swift */; };
+		2C17C1EF01385E28ADDBE8A1 /* MonitoringService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3711F0C18E8D5584830FAF46 /* MonitoringService.swift */; };
+		0A053C2F240154A8B1E25A7F /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				01E3888A8EA459A0AEE547B9 /* LunarConstants.swift in Sources */,
+				72C30D59162153CDAF6F68DB /* UsageLimit.swift in Sources */,
+				9D3DAE5FBB5859CCA3465BC3 /* LimitStore.swift in Sources */,
+				7A5780B1A59F5CDF9F74B2E9 /* ShieldEnforcer.swift in Sources */,
+				2C17C1EF01385E28ADDBE8A1 /* MonitoringService.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		9964A68517B35465B58E642A /* FamilyControls.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 72EB731B1EF25300A7B76D84 /* FamilyControls.framework */; };
+		47EA853C6D6C58BD9D08ED9F /* ManagedSettings.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = A3AB2A82A2EF50988F68478D /* ManagedSettings.framework */; };
+		C5829F55B6F0581EA604801C /* DeviceActivity.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 7B9843FAF3C75AB0A58ECE32 /* DeviceActivity.framework */; };
+		C9552ADFA584523EBA9D1DA5 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = FDA54C846AD85823A34EF601 /* Foundation.framework */; };
+		AFE1484EBCF05332AAF21AB7 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				9964A68517B35465B58E642A /* FamilyControls.framework in Frameworks */,
+				47EA853C6D6C58BD9D08ED9F /* ManagedSettings.framework in Frameworks */,
+				C5829F55B6F0581EA604801C /* DeviceActivity.framework in Frameworks */,
+				C9552ADFA584523EBA9D1DA5 /* Foundation.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		7C0F608002F2551599E75C17 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.lunar.sharedkit;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				CODE_SIGN_ENTITLEMENTS = LunarShared/LunarShared.entitlements;
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
+				SKIP_INSTALL = YES;
+				VERSIONING_SYSTEM = "apple-generic";
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				ONLY_ACTIVE_ARCH = YES;
+			};
+			name = Debug;
+		};
+		785D7862DFF55139B3A266F0 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.lunar.sharedkit;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				CODE_SIGN_ENTITLEMENTS = LunarShared/LunarShared.entitlements;
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
+				SKIP_INSTALL = YES;
+				VERSIONING_SYSTEM = "apple-generic";
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		4C130FAB8C7F5D0EA94F7BAA /* Build configuration list for PBXNativeTarget "LunarShared" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				7C0F608002F2551599E75C17 /* Debug */,
+				785D7862DFF55139B3A266F0 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		647EF22DD79C51208F691DF8 /* LunarShared */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 4C130FAB8C7F5D0EA94F7BAA /* Build configuration list for PBXNativeTarget "LunarShared" */;
+			buildPhases = (
+				0A053C2F240154A8B1E25A7F /* Sources */,
+				AFE1484EBCF05332AAF21AB7 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = LunarShared;
+			productName = LunarShared;
+			productReference = 78EE43D5CA13539F8B868B8C /* LunarShared.framework */;
+			productType = "com.apple.product-type.framework";
+		};
+		F926FD0D651E540C90518100 /* LunarApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 20B51D13BCD7578CA7786ACF /* LunarApp.swift */; };
+		90119DACD3DC522C9896B021 /* AppModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = E53ED75DE91E5292B577583D /* AppModel.swift */; };
+		1FBD588BA94C5A27872D023A /* LunarTheme.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7009F3B346825B22A82BFF26 /* LunarTheme.swift */; };
+		A42D60BE0AB8522CB74FCC03 /* RootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 60633C9B71AE5E64BE7CC1A0 /* RootView.swift */; };
+		2114252BA0D857CFABAB07B8 /* AuthorizationView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7C4F9C08072B57A4A3956627 /* AuthorizationView.swift */; };
+		8A0471D066375506AD9A17D4 /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C34AC6BDF4B25586955E1638 /* HomeView.swift */; };
+		62AC242F16C35036B0539E4C /* LimitEditorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F3E397FD6B145C2B8D53D257 /* LimitEditorView.swift */; };
+		ED2882697AA359F1A7682A6B /* UsageReportView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8BE5E5C610D05C32A47921B7 /* UsageReportView.swift */; };
+		A9FB826F920A528B96C9E59D /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F926FD0D651E540C90518100 /* LunarApp.swift in Sources */,
+				90119DACD3DC522C9896B021 /* AppModel.swift in Sources */,
+				1FBD588BA94C5A27872D023A /* LunarTheme.swift in Sources */,
+				A42D60BE0AB8522CB74FCC03 /* RootView.swift in Sources */,
+				2114252BA0D857CFABAB07B8 /* AuthorizationView.swift in Sources */,
+				8A0471D066375506AD9A17D4 /* HomeView.swift in Sources */,
+				62AC242F16C35036B0539E4C /* LimitEditorView.swift in Sources */,
+				ED2882697AA359F1A7682A6B /* UsageReportView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		3CFB2457F41C5EC583A054D8 /* SwiftUI.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = B83FBEFE2D265CF2917E6CB9 /* SwiftUI.framework */; };
+		28C72AB4E44B5E57BC31FC47 /* FamilyControls.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 72EB731B1EF25300A7B76D84 /* FamilyControls.framework */; };
+		3E665DCE51DC5EDBA87D89E0 /* ManagedSettings.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = A3AB2A82A2EF50988F68478D /* ManagedSettings.framework */; };
+		45783FA79E2454E4A65A4F80 /* DeviceActivity.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 7B9843FAF3C75AB0A58ECE32 /* DeviceActivity.framework */; };
+		79CC429C171E5DB49D667ADE /* LunarShared.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 78EE43D5CA13539F8B868B8C /* LunarShared.framework */; };
+		8423857FE01F58EFB1491915 /* LunarMonitor.appex in Frameworks */ = {isa = PBXBuildFile; fileRef = DB755CAF8C8A5075970137D3 /* LunarMonitor.appex */; };
+		4EC4C3FC7F2A5A60BFD7B007 /* LunarReport.appex in Frameworks */ = {isa = PBXBuildFile; fileRef = FF6BF24E6104537ABECC7394 /* LunarReport.appex */; };
+		0EF619E14BB558AB84EC9093 /* LunarShieldConfiguration.appex in Frameworks */ = {isa = PBXBuildFile; fileRef = 6D4B9EFA799F5CB6A8540A64 /* LunarShieldConfiguration.appex */; };
+		28546A7194D251BB8F40A758 /* LunarShieldAction.appex in Frameworks */ = {isa = PBXBuildFile; fileRef = CBBA23A8C02757AB85D4A026 /* LunarShieldAction.appex */; };
+		816558E1230E50D4A0BD6FED /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				3CFB2457F41C5EC583A054D8 /* SwiftUI.framework in Frameworks */,
+				28C72AB4E44B5E57BC31FC47 /* FamilyControls.framework in Frameworks */,
+				3E665DCE51DC5EDBA87D89E0 /* ManagedSettings.framework in Frameworks */,
+				45783FA79E2454E4A65A4F80 /* DeviceActivity.framework in Frameworks */,
+				79CC429C171E5DB49D667ADE /* LunarShared.framework in Frameworks */,
+				8423857FE01F58EFB1491915 /* LunarMonitor.appex in Frameworks */,
+				4EC4C3FC7F2A5A60BFD7B007 /* LunarReport.appex in Frameworks */,
+				0EF619E14BB558AB84EC9093 /* LunarShieldConfiguration.appex in Frameworks */,
+				28546A7194D251BB8F40A758 /* LunarShieldAction.appex in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		7B750455385F50E08B82564D /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 80B39B3909F35101923CFE9B /* Assets.xcassets */; };
+		1AFAE6462DF456CDAE0371DE /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = 9FB5DBA3BF075D7CBF21C806 /* PrivacyInfo.xcprivacy */; };
+		C5E2DF796A5E5DE0AA19C706 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				7B750455385F50E08B82564D /* Assets.xcassets in Resources */,
+				1AFAE6462DF456CDAE0371DE /* PrivacyInfo.xcprivacy in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		0663E380355D5D35B30372B4 /* LunarMonitor.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = DB755CAF8C8A5075970137D3 /* LunarMonitor.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		7E299555C9385FA994A522BE /* LunarReport.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = FF6BF24E6104537ABECC7394 /* LunarReport.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		3F93087A07C25F4B9D91C8A8 /* LunarShieldConfiguration.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 6D4B9EFA799F5CB6A8540A64 /* LunarShieldConfiguration.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		B787334065CF50C08255C02A /* LunarShieldAction.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = CBBA23A8C02757AB85D4A026 /* LunarShieldAction.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		6DFF6C97FBF25D8DA5F4CA70 /* LunarShared.framework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = 78EE43D5CA13539F8B868B8C /* LunarShared.framework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
+		FC569576F1EE57AFB0D636C3 /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				0663E380355D5D35B30372B4 /* LunarMonitor.appex in Embed Foundation Extensions */,
+				7E299555C9385FA994A522BE /* LunarReport.appex in Embed Foundation Extensions */,
+				3F93087A07C25F4B9D91C8A8 /* LunarShieldConfiguration.appex in Embed Foundation Extensions */,
+				B787334065CF50C08255C02A /* LunarShieldAction.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B8DA5B27FB8D5F65BEF53336 /* Embed Frameworks */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 10;
+			files = (
+				6DFF6C97FBF25D8DA5F4CA70 /* LunarShared.framework in Embed Frameworks */,
+			);
+			name = "Embed Frameworks";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		98E114648107597C8E28F829 /* PBXTargetDependency */ = {isa = PBXTargetDependency; target = 647EF22DD79C51208F691DF8 /* LunarShared */; targetProxy = CDECC49471F95FC68BA932C3 /* PBXContainerItemProxy */; };
+		CDECC49471F95FC68BA932C3 /* PBXContainerItemProxy */ = {isa = PBXContainerItemProxy;
+			containerPortal = 10F56AE9C3065EE2866A75C2 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 647EF22DD79C51208F691DF8;
+			remoteInfo = LunarShared;
+		};
+		2BC818925384517E8E58C3B3 /* PBXTargetDependency */ = {isa = PBXTargetDependency; target = 4447C685A6A35A5BA97D2366 /* LunarMonitor */; targetProxy = E80C7FCB8A775255A0613E58 /* PBXContainerItemProxy */; };
+		E80C7FCB8A775255A0613E58 /* PBXContainerItemProxy */ = {isa = PBXContainerItemProxy;
+			containerPortal = 10F56AE9C3065EE2866A75C2 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 4447C685A6A35A5BA97D2366;
+			remoteInfo = LunarMonitor;
+		};
+		24D254F487FA5050BA05A7C7 /* PBXTargetDependency */ = {isa = PBXTargetDependency; target = 33BF563CC09254609C0A6B90 /* LunarReport */; targetProxy = 6AB373015148567EB2BFE51F /* PBXContainerItemProxy */; };
+		6AB373015148567EB2BFE51F /* PBXContainerItemProxy */ = {isa = PBXContainerItemProxy;
+			containerPortal = 10F56AE9C3065EE2866A75C2 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 33BF563CC09254609C0A6B90;
+			remoteInfo = LunarReport;
+		};
+		3509FF99836856E7A4504E78 /* PBXTargetDependency */ = {isa = PBXTargetDependency; target = 605E6D4ED8305220A49C2A65 /* LunarShieldConfiguration */; targetProxy = B28126C877325A489F9E340A /* PBXContainerItemProxy */; };
+		B28126C877325A489F9E340A /* PBXContainerItemProxy */ = {isa = PBXContainerItemProxy;
+			containerPortal = 10F56AE9C3065EE2866A75C2 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 605E6D4ED8305220A49C2A65;
+			remoteInfo = LunarShieldConfiguration;
+		};
+		5B75A653BF23539486057687 /* PBXTargetDependency */ = {isa = PBXTargetDependency; target = 74E12BC0352157BCA350E101 /* LunarShieldAction */; targetProxy = 6BE4AB38337B5EADB1A7BFA0 /* PBXContainerItemProxy */; };
+		6BE4AB38337B5EADB1A7BFA0 /* PBXContainerItemProxy */ = {isa = PBXContainerItemProxy;
+			containerPortal = 10F56AE9C3065EE2866A75C2 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 74E12BC0352157BCA350E101;
+			remoteInfo = LunarShieldAction;
+		};
+		2CFCA1B5BDAD59FBA1793BE6 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = NO;
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.lunar;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				CODE_SIGN_ENTITLEMENTS = Lunar/Lunar.entitlements;
+				INFOPLIST_FILE = Lunar/Info.plist;
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				ONLY_ACTIVE_ARCH = YES;
+			};
+			name = Debug;
+		};
+		337979A603185ACFBDF8DDBA /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = NO;
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.lunar;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				CODE_SIGN_ENTITLEMENTS = Lunar/Lunar.entitlements;
+				INFOPLIST_FILE = Lunar/Info.plist;
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		A8FEB7F06CF35F0DA951B616 /* Build configuration list for PBXNativeTarget "Lunar" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				2CFCA1B5BDAD59FBA1793BE6 /* Debug */,
+				337979A603185ACFBDF8DDBA /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		DADBBA1E046057A29916A0AD /* Lunar */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A8FEB7F06CF35F0DA951B616 /* Build configuration list for PBXNativeTarget "Lunar" */;
+			buildPhases = (
+				A9FB826F920A528B96C9E59D /* Sources */,
+				816558E1230E50D4A0BD6FED /* Frameworks */,
+				C5E2DF796A5E5DE0AA19C706 /* Resources */,
+				FC569576F1EE57AFB0D636C3 /* Embed Foundation Extensions */,
+				B8DA5B27FB8D5F65BEF53336 /* Embed Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				98E114648107597C8E28F829 /* PBXTargetDependency */,
+				2BC818925384517E8E58C3B3 /* PBXTargetDependency */,
+				24D254F487FA5050BA05A7C7 /* PBXTargetDependency */,
+				3509FF99836856E7A4504E78 /* PBXTargetDependency */,
+				5B75A653BF23539486057687 /* PBXTargetDependency */,
+			);
+			name = Lunar;
+			productName = Lunar;
+			productReference = 4D49F5EF6C2552C1B0226965 /* Lunar.app */;
+			productType = "com.apple.product-type.application";
+		};
+		3D3F3600A9B35B51A4F36F6B /* DeviceActivityMonitorExtension.swift in Sources */ = {isa = PBXBuildFile; fileRef = BD5B506905DF5B14A5C9C5A0 /* DeviceActivityMonitorExtension.swift */; };
+		20F5D48016D85AF1B2153E39 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				3D3F3600A9B35B51A4F36F6B /* DeviceActivityMonitorExtension.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		DF2875FC47305FDDBB8C7EB9 /* DeviceActivity.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 7B9843FAF3C75AB0A58ECE32 /* DeviceActivity.framework */; };
+		784F2E85C1C45E2D9EBE47E6 /* ManagedSettings.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = A3AB2A82A2EF50988F68478D /* ManagedSettings.framework */; };
+		70AEE3CF85E75E99AD6CCD85 /* FamilyControls.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 72EB731B1EF25300A7B76D84 /* FamilyControls.framework */; };
+		A1DEBF6A94A955BBA7A7C926 /* LunarShared.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 78EE43D5CA13539F8B868B8C /* LunarShared.framework */; };
+		2235932C91615F64A36B123A /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				DF2875FC47305FDDBB8C7EB9 /* DeviceActivity.framework in Frameworks */,
+				784F2E85C1C45E2D9EBE47E6 /* ManagedSettings.framework in Frameworks */,
+				70AEE3CF85E75E99AD6CCD85 /* FamilyControls.framework in Frameworks */,
+				A1DEBF6A94A955BBA7A7C926 /* LunarShared.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		3E1CC1400A0F5887926F907A /* PBXTargetDependency */ = {isa = PBXTargetDependency; target = 647EF22DD79C51208F691DF8 /* LunarShared */; targetProxy = E1ED652645DE595A98B4C2FA /* PBXContainerItemProxy */; };
+		E1ED652645DE595A98B4C2FA /* PBXContainerItemProxy */ = {isa = PBXContainerItemProxy;
+			containerPortal = 10F56AE9C3065EE2866A75C2 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 647EF22DD79C51208F691DF8;
+			remoteInfo = LunarShared;
+		};
+		2FD9B2CBFAF85E799BC81D28 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = NO;
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.lunar.monitor;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				CODE_SIGN_ENTITLEMENTS = LunarMonitor/LunarMonitor.entitlements;
+				INFOPLIST_FILE = LunarMonitor/Info.plist;
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @executable_path/../../Frameworks";
+				SKIP_INSTALL = YES;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				ONLY_ACTIVE_ARCH = YES;
+			};
+			name = Debug;
+		};
+		B19F1EB292A45ACB9FBA772F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = NO;
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.lunar.monitor;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				CODE_SIGN_ENTITLEMENTS = LunarMonitor/LunarMonitor.entitlements;
+				INFOPLIST_FILE = LunarMonitor/Info.plist;
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @executable_path/../../Frameworks";
+				SKIP_INSTALL = YES;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		3DD9DDC8A1655A749FABE37A /* Build configuration list for PBXNativeTarget "LunarMonitor" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				2FD9B2CBFAF85E799BC81D28 /* Debug */,
+				B19F1EB292A45ACB9FBA772F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		4447C685A6A35A5BA97D2366 /* LunarMonitor */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 3DD9DDC8A1655A749FABE37A /* Build configuration list for PBXNativeTarget "LunarMonitor" */;
+			buildPhases = (
+				20F5D48016D85AF1B2153E39 /* Sources */,
+				2235932C91615F64A36B123A /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				3E1CC1400A0F5887926F907A /* PBXTargetDependency */,
+			);
+			name = LunarMonitor;
+			productName = LunarMonitor;
+			productReference = DB755CAF8C8A5075970137D3 /* LunarMonitor.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		AAEC574715655DC7B7CEC629 /* LunarReportExtension.swift in Sources */ = {isa = PBXBuildFile; fileRef = AAE42AED0EA35663B6644899 /* LunarReportExtension.swift */; };
+		DF7BAE275DA9516F85B0CB9E /* UsageReportScene.swift in Sources */ = {isa = PBXBuildFile; fileRef = 794675EEA57F52D4AA624841 /* UsageReportScene.swift */; };
+		4F7153165AC5537CBC0A64CD /* UsageReportView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 55B5B9EFE86657009143FA06 /* UsageReportView.swift */; };
+		43C00A55EA2D59779E49D403 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AAEC574715655DC7B7CEC629 /* LunarReportExtension.swift in Sources */,
+				DF7BAE275DA9516F85B0CB9E /* UsageReportScene.swift in Sources */,
+				4F7153165AC5537CBC0A64CD /* UsageReportView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		BCCA647189795BECAF7F01C2 /* DeviceActivity.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 7B9843FAF3C75AB0A58ECE32 /* DeviceActivity.framework */; };
+		96C5DA662C24574C94E253B9 /* FamilyControls.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 72EB731B1EF25300A7B76D84 /* FamilyControls.framework */; };
+		EC6F6195FF585134BD1284AC /* SwiftUI.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = B83FBEFE2D265CF2917E6CB9 /* SwiftUI.framework */; };
+		F01D1E720D335C5DA3B96851 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				BCCA647189795BECAF7F01C2 /* DeviceActivity.framework in Frameworks */,
+				96C5DA662C24574C94E253B9 /* FamilyControls.framework in Frameworks */,
+				EC6F6195FF585134BD1284AC /* SwiftUI.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		97EB2F65A3E355998AD4B507 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = NO;
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.lunar.report;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				CODE_SIGN_ENTITLEMENTS = LunarReport/LunarReport.entitlements;
+				INFOPLIST_FILE = LunarReport/Info.plist;
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @executable_path/../../Frameworks";
+				SKIP_INSTALL = YES;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				ONLY_ACTIVE_ARCH = YES;
+			};
+			name = Debug;
+		};
+		346E126B014252BE89CD999B /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = NO;
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.lunar.report;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				CODE_SIGN_ENTITLEMENTS = LunarReport/LunarReport.entitlements;
+				INFOPLIST_FILE = LunarReport/Info.plist;
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @executable_path/../../Frameworks";
+				SKIP_INSTALL = YES;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		5A3EA8B289405D5F9DF04840 /* Build configuration list for PBXNativeTarget "LunarReport" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				97EB2F65A3E355998AD4B507 /* Debug */,
+				346E126B014252BE89CD999B /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		33BF563CC09254609C0A6B90 /* LunarReport */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 5A3EA8B289405D5F9DF04840 /* Build configuration list for PBXNativeTarget "LunarReport" */;
+			buildPhases = (
+				43C00A55EA2D59779E49D403 /* Sources */,
+				F01D1E720D335C5DA3B96851 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = LunarReport;
+			productName = LunarReport;
+			productReference = FF6BF24E6104537ABECC7394 /* LunarReport.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		6319CC10BFBB57ED878301F4 /* ShieldConfigurationExtension.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5705D60EFE30507E91E0CE53 /* ShieldConfigurationExtension.swift */; };
+		E36CF12F2D7E5F0ABCE08944 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				6319CC10BFBB57ED878301F4 /* ShieldConfigurationExtension.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C9011E41AA205A929C584A98 /* ManagedSettings.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = A3AB2A82A2EF50988F68478D /* ManagedSettings.framework */; };
+		17ED804D08E25D59AB4D900C /* ManagedSettingsUI.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 9CA804B375FD5B349D56E8FC /* ManagedSettingsUI.framework */; };
+		40031EB57AA057E1ADF4C292 /* UIKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = C49966EAD96A565486ABC2F8 /* UIKit.framework */; };
+		ACB6B17CEBBD5EE38842BE60 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				C9011E41AA205A929C584A98 /* ManagedSettings.framework in Frameworks */,
+				17ED804D08E25D59AB4D900C /* ManagedSettingsUI.framework in Frameworks */,
+				40031EB57AA057E1ADF4C292 /* UIKit.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		53439E034B5B56D4B7CE06A3 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = NO;
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.lunar.shield-configuration;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				CODE_SIGN_ENTITLEMENTS = LunarShieldConfiguration/LunarShieldConfiguration.entitlements;
+				INFOPLIST_FILE = LunarShieldConfiguration/Info.plist;
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @executable_path/../../Frameworks";
+				SKIP_INSTALL = YES;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				ONLY_ACTIVE_ARCH = YES;
+			};
+			name = Debug;
+		};
+		972EB29C36D05D92B12E1062 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = NO;
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.lunar.shield-configuration;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				CODE_SIGN_ENTITLEMENTS = LunarShieldConfiguration/LunarShieldConfiguration.entitlements;
+				INFOPLIST_FILE = LunarShieldConfiguration/Info.plist;
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @executable_path/../../Frameworks";
+				SKIP_INSTALL = YES;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		CAC1C743C3F25EF292E145CE /* Build configuration list for PBXNativeTarget "LunarShieldConfiguration" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				53439E034B5B56D4B7CE06A3 /* Debug */,
+				972EB29C36D05D92B12E1062 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		605E6D4ED8305220A49C2A65 /* LunarShieldConfiguration */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = CAC1C743C3F25EF292E145CE /* Build configuration list for PBXNativeTarget "LunarShieldConfiguration" */;
+			buildPhases = (
+				E36CF12F2D7E5F0ABCE08944 /* Sources */,
+				ACB6B17CEBBD5EE38842BE60 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = LunarShieldConfiguration;
+			productName = LunarShieldConfiguration;
+			productReference = 6D4B9EFA799F5CB6A8540A64 /* LunarShieldConfiguration.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		239956663C535F0583B50F07 /* ShieldActionExtension.swift in Sources */ = {isa = PBXBuildFile; fileRef = 01CB564950E454AEA1F561BB /* ShieldActionExtension.swift */; };
+		6B5312231C2F5414AEB0EE0E /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				239956663C535F0583B50F07 /* ShieldActionExtension.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F4C510EF3F6E5137A8F05305 /* ManagedSettings.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = A3AB2A82A2EF50988F68478D /* ManagedSettings.framework */; };
+		1FA70178AC67504D921041A3 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F4C510EF3F6E5137A8F05305 /* ManagedSettings.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		1601E462E3835E3FB88ED441 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = NO;
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.lunar.shield-action;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				CODE_SIGN_ENTITLEMENTS = LunarShieldAction/LunarShieldAction.entitlements;
+				INFOPLIST_FILE = LunarShieldAction/Info.plist;
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @executable_path/../../Frameworks";
+				SKIP_INSTALL = YES;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				ONLY_ACTIVE_ARCH = YES;
+			};
+			name = Debug;
+		};
+		9AD78103D27F5AF988029AD5 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = NO;
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.lunar.shield-action;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				CODE_SIGN_ENTITLEMENTS = LunarShieldAction/LunarShieldAction.entitlements;
+				INFOPLIST_FILE = LunarShieldAction/Info.plist;
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @executable_path/../../Frameworks";
+				SKIP_INSTALL = YES;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		12E93ECD61F459F7B61FB282 /* Build configuration list for PBXNativeTarget "LunarShieldAction" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				1601E462E3835E3FB88ED441 /* Debug */,
+				9AD78103D27F5AF988029AD5 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		74E12BC0352157BCA350E101 /* LunarShieldAction */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 12E93ECD61F459F7B61FB282 /* Build configuration list for PBXNativeTarget "LunarShieldAction" */;
+			buildPhases = (
+				6B5312231C2F5414AEB0EE0E /* Sources */,
+				1FA70178AC67504D921041A3 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = LunarShieldAction;
+			productName = LunarShieldAction;
+			productReference = CBBA23A8C02757AB85D4A026 /* LunarShieldAction.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		F06E937720C85B9EA9C2D0A9 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_TESTABILITY = YES;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				ONLY_ACTIVE_ARCH = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		65CF3F81D4E154DC9FDAA540 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		4CD67A5B56F25B2B9563254C /* Build configuration list for PBXProject "Lunar" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F06E937720C85B9EA9C2D0A9 /* Debug */,
+				65CF3F81D4E154DC9FDAA540 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+	};
+	rootObject = 10F56AE9C3065EE2866A75C2 /* Project object */;
+}

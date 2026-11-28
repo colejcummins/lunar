@@ -1,0 +1,188 @@
+name: Lunar
+options:
+  bundleIdPrefix: com.example
+  deploymentTarget:
+    iOS: "17.0"
+  createIntermediateGroups: true
+  groupSortPosition: top
+  developmentLanguage: en
+
+settings:
+  base:
+    SWIFT_VERSION: "5.9"
+    TARGETED_DEVICE_FAMILY: "1,2"
+    MARKETING_VERSION: "1.0.0"
+    CURRENT_PROJECT_VERSION: "1"
+    DEVELOPMENT_TEAM: ""
+    CODE_SIGN_STYLE: Automatic
+    ENABLE_USER_SCRIPT_SANDBOXING: true
+
+targets:
+  LunarShared:
+    type: framework
+    platform: iOS
+    sources:
+      - path: LunarShared/Sources
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.example.lunar.sharedkit
+        PRODUCT_NAME: LunarShared
+        GENERATE_INFOPLIST_FILE: YES
+        SKIP_INSTALL: YES
+        CODE_SIGN_ENTITLEMENTS: LunarShared/LunarShared.entitlements
+        DEFINES_MODULE: YES
+        APPLICATION_EXTENSION_API_ONLY: YES
+    entitlements:
+      path: LunarShared/LunarShared.entitlements
+
+  Lunar:
+    type: application
+    platform: iOS
+    sources:
+      - path: Lunar
+        excludes:
+          - "**/*.entitlements"
+          - "Info.plist"
+    dependencies:
+      - target: LunarShared
+      - target: LunarMonitor
+        embed: true
+      - target: LunarReport
+        embed: true
+      - target: LunarShieldConfiguration
+        embed: true
+      - target: LunarShieldAction
+        embed: true
+      - sdk: FamilyControls.framework
+      - sdk: ManagedSettings.framework
+      - sdk: DeviceActivity.framework
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.example.lunar
+        PRODUCT_NAME: Lunar
+        INFOPLIST_FILE: Lunar/Info.plist
+        CODE_SIGN_ENTITLEMENTS: Lunar/Lunar.entitlements
+        GENERATE_INFOPLIST_FILE: NO
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME: AccentColor
+        SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD: NO
+    entitlements:
+      path: Lunar/Lunar.entitlements
+
+  LunarMonitor:
+    type: app-extension
+    platform: iOS
+    sources:
+      - path: LunarMonitor
+        excludes:
+          - "**/*.entitlements"
+          - "Info.plist"
+    dependencies:
+      - target: LunarShared
+      - sdk: DeviceActivity.framework
+      - sdk: ManagedSettings.framework
+      - sdk: FamilyControls.framework
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.example.lunar.monitor
+        PRODUCT_NAME: LunarMonitor
+        INFOPLIST_FILE: LunarMonitor/Info.plist
+        CODE_SIGN_ENTITLEMENTS: LunarMonitor/LunarMonitor.entitlements
+        GENERATE_INFOPLIST_FILE: NO
+        APPLICATION_EXTENSION_API_ONLY: YES
+        LD_RUNPATH_SEARCH_PATHS: "$(inherited) @executable_path/Frameworks @executable_path/../../Frameworks"
+    entitlements:
+      path: LunarMonitor/LunarMonitor.entitlements
+    info:
+      path: LunarMonitor/Info.plist
+      properties:
+        CFBundleDisplayName: Lunar Monitor
+        NSExtension:
+          NSExtensionPointIdentifier: com.apple.deviceactivity.monitor-extension
+          NSExtensionPrincipalClass: "$(PRODUCT_MODULE_NAME).DeviceActivityMonitorExtension"
+
+  LunarReport:
+    type: app-extension
+    platform: iOS
+    sources:
+      - path: LunarReport
+        excludes:
+          - "**/*.entitlements"
+          - "Info.plist"
+    dependencies:
+      - sdk: DeviceActivity.framework
+      - sdk: FamilyControls.framework
+      - sdk: SwiftUI.framework
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.example.lunar.report
+        PRODUCT_NAME: LunarReport
+        INFOPLIST_FILE: LunarReport/Info.plist
+        CODE_SIGN_ENTITLEMENTS: LunarReport/LunarReport.entitlements
+        GENERATE_INFOPLIST_FILE: NO
+        APPLICATION_EXTENSION_API_ONLY: YES
+        LD_RUNPATH_SEARCH_PATHS: "$(inherited) @executable_path/Frameworks @executable_path/../../Frameworks"
+    entitlements:
+      path: LunarReport/LunarReport.entitlements
+
+  LunarShieldConfiguration:
+    type: app-extension
+    platform: iOS
+    sources:
+      - path: LunarShieldConfiguration
+        excludes:
+          - "**/*.entitlements"
+          - "Info.plist"
+    dependencies:
+      - sdk: ManagedSettings.framework
+      - sdk: ManagedSettingsUI.framework
+      - sdk: UIKit.framework
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.example.lunar.shield-configuration
+        PRODUCT_NAME: LunarShieldConfiguration
+        INFOPLIST_FILE: LunarShieldConfiguration/Info.plist
+        CODE_SIGN_ENTITLEMENTS: LunarShieldConfiguration/LunarShieldConfiguration.entitlements
+        GENERATE_INFOPLIST_FILE: NO
+        APPLICATION_EXTENSION_API_ONLY: YES
+        LD_RUNPATH_SEARCH_PATHS: "$(inherited) @executable_path/Frameworks @executable_path/../../Frameworks"
+    entitlements:
+      path: LunarShieldConfiguration/LunarShieldConfiguration.entitlements
+
+  LunarShieldAction:
+    type: app-extension
+    platform: iOS
+    sources:
+      - path: LunarShieldAction
+        excludes:
+          - "**/*.entitlements"
+          - "Info.plist"
+    dependencies:
+      - sdk: ManagedSettings.framework
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.example.lunar.shield-action
+        PRODUCT_NAME: LunarShieldAction
+        INFOPLIST_FILE: LunarShieldAction/Info.plist
+        CODE_SIGN_ENTITLEMENTS: LunarShieldAction/LunarShieldAction.entitlements
+        GENERATE_INFOPLIST_FILE: NO
+        APPLICATION_EXTENSION_API_ONLY: YES
+        LD_RUNPATH_SEARCH_PATHS: "$(inherited) @executable_path/Frameworks @executable_path/../../Frameworks"
+    entitlements:
+      path: LunarShieldAction/LunarShieldAction.entitlements
+
+schemes:
+  Lunar:
+    build:
+      targets:
+        Lunar: all
+        LunarShared: all
+        LunarMonitor: all
+        LunarReport: all
+        LunarShieldConfiguration: all
+        LunarShieldAction: all
+    run:
+      config: Debug
+      askForAppToLaunch: false
+    archive:
+      config: Release
